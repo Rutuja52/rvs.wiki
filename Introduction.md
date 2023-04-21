@@ -1,3 +1,3 @@
 |Sl no.|Name|Hobbies|Photo|
 |------|----|-------|-----|
-[1]----|Rutuja|
+|[1]|Rutuja|nothing|
